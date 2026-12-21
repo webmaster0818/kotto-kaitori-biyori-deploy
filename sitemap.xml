@@ -1082,7 +1082,7 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/artist/kumagai-morikazu/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1262,7 +1262,7 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/review/fukuchan/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1334,13 +1334,13 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/review/tifana/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/review/uriel/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1394,7 +1394,7 @@
   </url>
   <url>
     <loc>https://kottokaitori-biyori.com/guide/kifu/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2571,6 +2571,18 @@
   <url>
     <loc>https://kottokaitori-biyori.com/learn/hansen-douka/</loc>
     <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/learn/kyoho-ichibukin/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kottokaitori-biyori.com/learn/ichirin-douka/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
